@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-064131-0CA0-LuBinaryBalancedTernaryFiniteness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "00502d4b1529ada8d8398a65c6ec31de51f1af2037646cbee7081539bbd6ca16",
+      "source": {
+        "revision": "45974124874964db4e5bd049c847a5097f4b1593",
+        "path": "README.md",
+        "sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a",
+        "authors": [
+          "Steven Lu"
+        ],
+        "locator": "Steven Lu, OEIS A396334, revision nineteen, lines five and six, the name and the finiteness question in the comment.",
+        "prior_credit": "Steven Lu recorded this question in revision twelve of A396334. Amiram Eldar later extended the list of examples."
+      },
+      "reading": {
+        "en": {
+          "statement": "Write every nonnegative integer in ordinary binary with digits $0,1$ and in balanced ternary with digits $-1,0,1$ and place values $1,3,9,\\ldots$. Write zero as the single digit $0$. Use no leading zeros. Let $S$ be the set of integers for which both digit strings read identically in either direction.\n\nIs $S$ finite?",
+          "title": "Are there only finitely many palindromes shared by binary and balanced ternary?",
+          "value": "Finiteness would put a common upper bound on the values. Infinitude would give examples beyond every proposed cutoff."
+        },
+        "zh": {
+          "statement": "把非负整数分别写成通常的二进制和平衡三进制。二进制数码为 $0,1$，平衡三进制数码为 $-1,0,1$，从个位起的位权分别为 $1,3,9,\\ldots$。零写成单个 $0$，正数不加前导零。记 $S$ 为在这两种表示下数码都正读反读一样的非负整数所成的集合。\n\n集合 $S$ 是否有限？",
+          "title": "在二进制和平衡三进制下都回文的非负整数是否只有有限多个",
+          "value": "若集合有限，所有例子就有统一的上界。若集合无限，无论界限多大，都能找到更大的例子。"
+        }
+      }
+    }
+  }
 }
