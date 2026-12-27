@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "00502d4b1529ada8d8398a65c6ec31de51f1af2037646cbee7081539bbd6ca16",
-      "source": {
-        "revision": "45974124874964db4e5bd049c847a5097f4b1593",
-        "path": "README.md",
-        "sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a",
-        "authors": [
-          "Steven Lu"
-        ],
-        "locator": "Steven Lu, OEIS A396334, revision nineteen, lines five and six, the name and the finiteness question in the comment.",
-        "prior_credit": "Steven Lu recorded this question in revision twelve of A396334. Amiram Eldar later extended the list of examples."
-      },
       "reading": {
         "en": {
           "statement": "Write every nonnegative integer in ordinary binary with digits $0,1$ and in balanced ternary with digits $-1,0,1$ and place values $1,3,9,\\ldots$. Write zero as the single digit $0$. Use no leading zeros. Let $S$ be the set of integers for which both digit strings read identically in either direction.\n\nIs $S$ finite?",
@@ -35,7 +23,43 @@
           "title": "在二进制和平衡三进制下都回文的非负整数是否只有有限多个",
           "value": "若集合有限，所有例子就有统一的上界。若集合无限，无论界限多大，都能找到更大的例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero belongs to the set. No uniform digit cap is assumed.",
+        "correspondence": {
+          "conclusion": "The set of common values is finite.",
+          "correspondence": "The left fold appends a digit by multiplying the current value by the base and adding that digit. The allowed digits are complete residue systems. In either expansion a positive value must start with one, since a leading negative in balanced ternary outweighs all lower places. The singleton zero accounts for zero. The reversal condition applies to each word independently at the same value.",
+          "definitions": "Nonnegative integer values and nonempty lists of integer digits ordered from the leading digit to the units place.",
+          "hypotheses": "The signed digit $-1$ occupies a single position. Each representation is reversed separately. There is no bound on either length.",
+          "reviewer": "site-review-kzmzPawWeiJ4DcafNd4KDGv9mXqJJx7MPjysBt2udRU",
+          "scope": "Zero belongs to the set. No uniform digit cap is assumed.",
+          "source_statement": "Write every nonnegative integer in ordinary binary with digits $0,1$ and in balanced ternary with digits $-1,0,1$ and place values $1,3,9,\\ldots$. Write zero as the single digit $0$. Use no leading zeros. Let $S$ be the set of integers for which both digit strings read identically in either direction.\n\nIs $S$ finite?"
+        },
+        "dependencies": "Natural and integer arithmetic, finite lists, list palindromes and finiteness of sets.",
+        "domains": "Nonnegative integer values and nonempty lists of integer digits ordered from the leading digit to the units place.",
+        "evidence": {
+          "audit_sha256": "7398602a30b777b52ca8ec78e05e4db300aa7a66310814fc71c1c4f4924b64d2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fd041f183f8c28e660f2ef0e276e0073d40f309ef03363e98ee470ce1e7cc3f9"
+        },
+        "nonvacuity": "Zero and one have single digit representations in both bases. Line seven gives the example of seventy three.",
+        "preparer": "site-publication-45974124874964db4e5bd049c847a5097f4b1593",
+        "reviewer": "site-review-kzmzPawWeiJ4DcafNd4KDGv9mXqJJx7MPjysBt2udRU",
+        "source_sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a",
+        "target_digest": "00502d4b1529ada8d8398a65c6ec31de51f1af2037646cbee7081539bbd6ca16"
+      },
+      "source": {
+        "authors": [
+          "Steven Lu"
+        ],
+        "locator": "Steven Lu, OEIS A396334, revision nineteen, lines five and six, the name and the finiteness question in the comment.",
+        "path": "README.md",
+        "prior_credit": "Steven Lu recorded this question in revision twelve of A396334. Amiram Eldar later extended the list of examples.",
+        "revision": "45974124874964db4e5bd049c847a5097f4b1593",
+        "sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a"
+      },
+      "state": "ready",
+      "target_digest": "00502d4b1529ada8d8398a65c6ec31de51f1af2037646cbee7081539bbd6ca16"
     }
   }
 }

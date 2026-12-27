@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "clause": "domain",
+      "conclusion": "The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The ambient type is naturally nonnegative and includes zero. Both canonical zero words are single zero digits, as the pinned table shows.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "clause": "reversal",
+      "conclusion": "The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The Mathlib list predicate is exactly invariance under reversal. Each digit of signed ternary is an integer element and is reversed as one symbol.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "clause": "canonical",
+      "conclusion": "The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The word for zero is a singleton with digit zero. A word for a positive term begins with one, excluding empty and leading-zero expansions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "clause": "binary",
+      "conclusion": "The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The ordinary binary input uses base two with precisely zero and one as allowed digits. A one in the leading place gives the conventional positive expansion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "clause": "balanced",
+      "conclusion": "The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The base-three input permits a signed digit of negative one, zero or one in each position. Position weights are the powers of three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "clause": "place",
+      "conclusion": "The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The fold starts from zero, multiplies by the base, and then adds the next digit. It evaluates most significant digit first for both representations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is represented by a single digit and every positive witness begins with one. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "clause": "finite",
+      "conclusion": "The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "definitions": "The frozen file evaluates signed or unsigned digits in their own base and checks reversed-list equality. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "dependencies": "I verified the precise palindrome lemma, both alphabets, and the positional folds against the frozen source. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "hypotheses": "The two witnesses use their separate digit alphabets and canonical start conditions. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "nonvacuity": "I checked both representations for zero, one, seventy-three and the twentieth displayed number in Lean. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "quantifiers": "The value ranges over nonnegative naturals and both words may have arbitrary length. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "scope_and_credit": "I checked the original finiteness question and the numerical examples in Lu's fixed revision. The set in the target contains all common nonnegative values, not a finite table or a predetermined cutoff. Finiteness quantifies over the entire set.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fd041f183f8c28e660f2ef0e276e0073d40f309ef03363e98ee470ce1e7cc3f9",
+  "repository": "lean4human/L4H-20261227-064131-0CA0-LuBinaryBalancedTernaryFiniteness",
+  "reviewer_operation": "site-review-kzmzPawWeiJ4DcafNd4KDGv9mXqJJx7MPjysBt2udRU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared every clause with the fixed original, the exact frozen manuscript and Lean file, and both publication languages. The two separate alphabets, canonical representations, place values and unrestricted set finiteness agree. The target asks for finiteness of the entire subset of natural numbers, with no limit on the length in either base. The original revision adds exactly this question. The finite enumeration and both odd-length restrictions do not decide it.",
+  "source_digest": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a",
+  "target_id": "proposition"
+}

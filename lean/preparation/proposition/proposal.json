@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "n : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "palindromes",
+      "id": "reversal",
+      "lean_fragment": "List.Palindrome ds",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Nonnegative integers",
+      "id": "canonical",
+      "lean_fragment": "ds = [0] ∨ ds.head? = some 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "binary",
+      "id": "binary",
+      "lean_fragment": "luWord n 2 [0, 1]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "balanced ternary",
+      "id": "balanced",
+      "lean_fragment": "luWord n 3 [-1, 0, 1]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "binary and balanced ternary",
+      "id": "place",
+      "lean_fragment": "ds.foldl (fun x d => b * x + d) 0 = (n : ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "whether this sequence is finite",
+      "id": "finite",
+      "lean_fragment": "{n : ℕ | luShared n}.Finite",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-45974124874964db4e5bd049c847a5097f4b1593",
+  "reading": {
+    "en": {
+      "contribution": "Finiteness would put a common upper bound on the values. Infinitude would give examples beyond every proposed cutoff.",
+      "credit": "Steven Lu recorded this question in revision twelve of A396334. Amiram Eldar later extended the list of examples.",
+      "motivation": "The jump from the nineteenth term to the twentieth is large. Could the list eventually stop altogether?",
+      "statement": "Write every nonnegative integer in ordinary binary with digits $0,1$ and in balanced ternary with digits $-1,0,1$ and place values $1,3,9,\\ldots$. Write zero as the single digit $0$. Use no leading zeros. Let $S$ be the set of integers for which both digit strings read identically in either direction.\n\nIs $S$ finite?",
+      "title": "Are there only finitely many palindromes shared by binary and balanced ternary?"
+    },
+    "zh": {
+      "contribution": "若集合有限，所有例子就有统一的上界。若集合无限，无论界限多大，都能找到更大的例子。",
+      "credit": "Steven Lu 在 A396334 第十二版提出了有限性问题。Amiram Eldar 随后补充了一个例子。",
+      "motivation": "第十九项和第二十项之间相隔很远。这个数列会不会最终停止？",
+      "statement": "把非负整数分别写成通常的二进制和平衡三进制。二进制数码为 $0,1$，平衡三进制数码为 $-1,0,1$，从个位起的位权分别为 $1,3,9,\\ldots$。零写成单个 $0$，正数不加前导零。记 $S$ 为在这两种表示下数码都正读反读一样的非负整数所成的集合。\n\n集合 $S$ 是否有限？",
+      "title": "在二进制和平衡三进制下都回文的非负整数是否只有有限多个"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-064131-0CA0-LuBinaryBalancedTernaryFiniteness",
+  "review_scope": {
+    "boundary_cases": "Zero belongs to the set. No uniform digit cap is assumed.",
+    "correspondence": {
+      "conclusion": "The set of common values is finite.",
+      "correspondence": "The left fold appends a digit by multiplying the current value by the base and adding that digit. The allowed digits are complete residue systems. In either expansion a positive value must start with one, since a leading negative in balanced ternary outweighs all lower places. The singleton zero accounts for zero. The reversal condition applies to each word independently at the same value.",
+      "definitions": "Nonnegative integer values and nonempty lists of integer digits ordered from the leading digit to the units place.",
+      "hypotheses": "The signed digit $-1$ occupies a single position. Each representation is reversed separately. There is no bound on either length.",
+      "reviewer": "site-review-kzmzPawWeiJ4DcafNd4KDGv9mXqJJx7MPjysBt2udRU",
+      "scope": "Zero belongs to the set. No uniform digit cap is assumed.",
+      "source_statement": "Write every nonnegative integer in ordinary binary with digits $0,1$ and in balanced ternary with digits $-1,0,1$ and place values $1,3,9,\\ldots$. Write zero as the single digit $0$. Use no leading zeros. Let $S$ be the set of integers for which both digit strings read identically in either direction.\n\nIs $S$ finite?"
+    },
+    "dependencies": "Natural and integer arithmetic, finite lists, list palindromes and finiteness of sets.",
+    "domains": "Nonnegative integer values and nonempty lists of integer digits ordered from the leading digit to the units place.",
+    "nonvacuity": "Zero and one have single digit representations in both bases. Line seven gives the example of seventy three.",
+    "preparer": "site-publication-45974124874964db4e5bd049c847a5097f4b1593",
+    "reviewer": "site-review-kzmzPawWeiJ4DcafNd4KDGv9mXqJJx7MPjysBt2udRU",
+    "source_sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a",
+    "target_digest": "00502d4b1529ada8d8398a65c6ec31de51f1af2037646cbee7081539bbd6ca16"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Steven Lu"
+    ],
+    "locator": "Steven Lu, OEIS A396334, revision nineteen, lines five and six, the name and the finiteness question in the comment.",
+    "path": "README.md",
+    "prior_credit": "Steven Lu recorded this question in revision twelve of A396334. Amiram Eldar later extended the list of examples.",
+    "revision": "45974124874964db4e5bd049c847a5097f4b1593",
+    "sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a"
+  },
+  "source_digest": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a",
+  "sources": {
+    "README.md": {
+      "sha256": "9baefada83e55b4495fcf7b017e87acaf5dc1c16fe9744ca7708a4c53115e03a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.List.Palindrome\nimport Mathlib.Data.Set.Finite.Basic\n\ndef luWord (n : ℕ) (b : ℤ) (digits : List ℤ) : Prop :=\n  ∃ ds : List ℤ, List.Palindrome ds ∧\n    (ds = [0] ∨ ds.head? = some 1) ∧\n    (∀ d ∈ ds, d ∈ digits) ∧\n    ds.foldl (fun x d => b * x + d) 0 = (n : ℤ)\n\ndef luShared (n : ℕ) : Prop :=\n  luWord n 2 [0, 1] ∧ luWord n 3 [-1, 0, 1]\n\ndef wishpool_target_prop : Prop :=\n  {n : ℕ | luShared n}.Finite\n",
+    "state": "preparing",
+    "target_digest": "00502d4b1529ada8d8398a65c6ec31de51f1af2037646cbee7081539bbd6ca16"
+  },
+  "target_id": "proposition"
+}
